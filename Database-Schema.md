@@ -9,7 +9,7 @@
 | bcc          | false | false | nvarchar(MAX) | true        | false         |
 | cc           | false | false | nvarchar(MAX) | true        | false         |
 | debug        | false | false | int           | true        | false         |
-| form name    | false | false | nvarchar(MAX) | true        | false         |
+| form_name    | false | false | nvarchar(MAX) | true        | false         |
 | honeypot     | false | false | nvarchar(MAX) | true        | false         |
 | redirect     | false | false | nvarchar(MAX) | true        | false         |
 | reply_to     | false | false | nvarchar(MAX) | true        | false         |
