@@ -5,8 +5,8 @@
 | id           | true  |       | int           | false       | true          |
 | request_uri  | false | false | nvarchar(MAX) | true        | false         |
 | http_referer | false | false | nvarchar(MAX) | true        | false         |
-| created_at   | false | false | datetime      | true        | false         |
 | email_status | false | false | int           | true        | false         |
+| created_at   | false | false | datetime      | true        | false         |
 | bcc          | false | false | nvarchar(MAX) | true        | false         |
 | cc           | false | false | nvarchar(MAX) | true        | false         |
 | debug        | false | false | int           | true        | false         |
