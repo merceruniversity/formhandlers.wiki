@@ -25,3 +25,4 @@
 | submission_id | false | true  | int           | false       | false         |
 | name          | false | false | nvarchar(MAX) | true        | false         |
 | value         | false | false | nvarchar(MAX) | true        | false         |
+| created_at    | false | false | datetime      | true        | false         |
